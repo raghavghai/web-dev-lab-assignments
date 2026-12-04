@@ -1,0 +1,352 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  background-color: #f8f6f1;
+  color: #1c2826;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Responsive Flexbox Navigation Header */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5dfd3;
+  padding: 16px 0;
+}
+
+.nav-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #16302b;
+}
+
+.brand-logo span {
+  color: #c85a32;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li a {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #3d4f4b;
+}
+
+.nav-links li a:hover {
+  color: #c85a32;
+}
+
+.cart-pill {
+  background-color: #16302b;
+  color: #ffffff !important;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+/* Compact Editorial Hero Banner */
+.hero-banner {
+  background-image: linear-gradient(135deg, #16302b, #234e45);
+  padding: 40px 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-tag {
+  font-family: "Roboto", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #f4d19b;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.hero-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 12px 0;
+}
+
+.hero-description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #d7e3df;
+  max-width: 640px;
+  margin: 0;
+}
+
+/* Main Product Listing Section */
+.catalog-section {
+  padding: 40px 0 56px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  color: #16302b;
+  margin: 0 0 6px 0;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #5c6b67;
+  margin: 0;
+}
+
+/* Primary Flex Container: wraps 9 product cards automatically across viewports */
+.products-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+}
+
+/*
+  Flex Item Sizing:
+  - flex-grow: 1 allows cards to expand evenly into available row space.
+  - flex-shrink: 1 allows cards to contract smoothly on very narrow screens.
+  - flex-basis: 290px sets the ideal starting width (3 per row on desktop,
+    2 per row on tablet, and 1 per row on mobile).
+*/
+.product-card {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 290px;
+  max-width: 344px;
+  background-color: #ffffff;
+  border: 1px solid #e6dfd3;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(22, 48, 43, 0.06);
+}
+
+.cover-stage {
+  background-color: #f2ede3;
+  padding: 16px 18px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.category-badge {
+  align-self: flex-start;
+  font-family: "Roboto", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 14px;
+  color: #ffffff;
+}
+
+.badge-tech {
+  background-color: #16302b;
+}
+
+.badge-growth {
+  background-color: #c85a32;
+}
+
+.badge-design {
+  background-color: #2c6e63;
+}
+
+.badge-science {
+  background-color: #4f5d75;
+}
+
+.badge-business {
+  background-color: #a66a22;
+}
+
+.book-cover {
+  height: 175px;
+  width: auto;
+  max-width: 130px;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 6px 14px rgba(22, 48, 43, 0.22);
+}
+
+.card-body {
+  padding: 18px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.book-author {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #7c6f5b;
+  margin: 0 0 6px 0;
+}
+
+.book-title {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #16302b;
+  margin: 0 0 8px 0;
+}
+
+.book-summary {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #4f5d59;
+  margin: 0 0 16px 0;
+  flex-grow: 1;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  margin-bottom: 14px;
+  border-top: 1px solid #ede7dc;
+}
+
+.book-price {
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #16302b;
+}
+
+.book-rating {
+  font-family: "Roboto", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #b45309;
+  background-color: #fef3c7;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-cart,
+.btn-buy {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-cart {
+  background-color: transparent;
+  color: #16302b;
+  border: 2px solid #16302b;
+}
+
+.btn-buy {
+  background-color: #c85a32;
+  color: #ffffff;
+  border: 2px solid #c85a32;
+}
+
+/* Clean Flexbox Footer */
+.site-footer {
+  background-color: #16302b;
+  padding: 28px 0;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.footer-brand {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.footer-text {
+  font-size: 13px;
+  color: #b9ccc6;
+  margin: 0;
+}
+
+/* Media Query for Tablet and Desktop Navigation */
+@media (min-width: 768px) {
+  .nav-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-heading {
+    font-size: 42px;
+  }
+}
