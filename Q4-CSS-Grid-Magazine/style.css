@@ -1,0 +1,466 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f7f5f0;
+  color: #141414;
+  font-family: "Open Sans", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Primary Page Grid with Named Template Areas (Mobile-First 1-Column Stack) */
+.magazine-layout {
+  max-width: 1120px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto auto 1fr auto;
+  gap: 22px;
+  grid-template-areas:
+    "header"
+    "featured"
+    "sidebar"
+    "articles"
+    "footer";
+}
+
+/* Prevent narrow-viewport horizontal grid blowout */
+.magazine-layout > * {
+  min-width: 0;
+}
+
+/* Region 1: Header / Masthead */
+.masthead {
+  grid-area: header;
+  background-color: #111111;
+  color: #ffffff;
+  padding: 18px 20px 16px 20px;
+  border-bottom: 4px solid #d62828;
+}
+
+.masthead-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #2e2e2e;
+}
+
+.issue-meta {
+  font-family: "Roboto", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #bdbdbd;
+}
+
+.magazine-title {
+  font-family: "Playfair Display SC", serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+  margin: 12px 0;
+  color: #ffffff;
+}
+
+.masthead-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  padding-top: 12px;
+  border-top: 1px solid #2e2e2e;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #e5e5e5;
+}
+
+.masthead-nav a:hover {
+  color: #ff4d4d;
+}
+
+/* Region 2: Featured Lead Story using Overlapping CSS Grid Tracks */
+.featured-story {
+  grid-area: featured;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 400px;
+  border: 1px solid #d8d3c8;
+  background-color: #111111;
+  overflow: hidden;
+}
+
+.featured-image {
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.featured-overlay {
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+  align-self: end;
+  background-image: linear-gradient(
+    to top,
+    rgba(17, 17, 17, 0.95),
+    rgba(17, 17, 17, 0.72) 68%,
+    rgba(17, 17, 17, 0)
+  );
+  padding: 48px 20px 22px 20px;
+  color: #ffffff;
+}
+
+.kicker-badge {
+  display: inline-block;
+  background-color: #d62828;
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  padding: 5px 11px;
+  margin-bottom: 10px;
+}
+
+.featured-headline {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  line-height: 1.22;
+  margin: 0 0 10px 0;
+  color: #ffffff;
+}
+
+.featured-excerpt {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #e5e5e5;
+  margin: 0 0 12px 0;
+  max-width: 620px;
+}
+
+.byline {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #f4b4b4;
+  margin: 0;
+}
+
+/* Region 3: Editorial Sidebar Highlights */
+.editor-sidebar {
+  grid-area: sidebar;
+  background-color: #ffffff;
+  border: 1px solid #d8d3c8;
+  border-top: 4px solid #111111;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sidebar-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin: 0 0 14px 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #d62828;
+  color: #111111;
+}
+
+.brief-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.brief-item {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 10px;
+  align-items: start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ebe6dc;
+}
+
+.brief-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.brief-index {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #d62828;
+  line-height: 1;
+}
+
+.brief-tag {
+  display: block;
+  font-family: "Roboto", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #6b6b6b;
+  margin-bottom: 4px;
+}
+
+.brief-title {
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  line-height: 1.35;
+  margin: 0;
+  color: #141414;
+}
+
+.newsletter-box {
+  background-color: #141414;
+  color: #ffffff;
+  padding: 18px;
+  border-left: 4px solid #d62828;
+}
+
+.newsletter-kicker {
+  font-family: "Roboto", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #ff6b6b;
+  margin: 0 0 6px 0;
+}
+
+.newsletter-title {
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  margin: 0 0 6px 0;
+}
+
+.newsletter-copy {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d4d4d4;
+  margin: 0 0 14px 0;
+}
+
+.subscribe-button {
+  width: 100%;
+  background-color: #d62828;
+  color: #ffffff;
+  border: none;
+  padding: 11px 14px;
+  font-family: "Roboto", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.subscribe-button:hover {
+  background-color: #b71c1c;
+}
+/* Region 4: Fluid Multi-Column Articles Grid using repeat(auto-fit, minmax()) */
+.articles-section {
+  grid-area: articles;
+}
+
+.section-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 2px solid #111111;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  margin: 0;
+  color: #111111;
+}
+
+.section-meta {
+  font-family: "Roboto", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #d62828;
+}
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 24px;
+}
+
+.article-card {
+  background-color: #ffffff;
+  border: 1px solid #d8d3c8;
+  display: flex;
+  flex-direction: column;
+}
+
+.article-image {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+  background-color: #e5e0d5;
+}
+
+.article-body {
+  padding: 18px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.article-category {
+  font-family: "Roboto", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #d62828;
+  margin-bottom: 8px;
+}
+
+.article-title {
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  line-height: 1.3;
+  margin: 0 0 10px 0;
+  color: #111111;
+}
+
+.article-summary {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #4a4a4a;
+  margin: 0 0 16px 0;
+  flex-grow: 1;
+}
+
+.article-meta {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #737373;
+  padding-top: 10px;
+  border-top: 1px solid #ebe6dc;
+  margin: 0;
+}
+
+/* Region 5: Editorial Footer */
+.magazine-footer {
+  grid-area: footer;
+  background-color: #111111;
+  color: #ffffff;
+  border-top: 4px solid #d62828;
+  padding: 24px 20px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.footer-brand {
+  font-family: "Playfair Display SC", serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.footer-note {
+  font-size: 13px;
+  color: #bdbdbd;
+  margin: 0;
+}
+
+/* Tablet Breakpoint (601px and above) */
+@media screen and (min-width: 601px) {
+  .magazine-layout {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .masthead {
+    padding: 20px 28px 18px 28px;
+  }
+
+  .magazine-title {
+    font-size: 44px;
+    letter-spacing: 3px;
+  }
+
+  .masthead-nav {
+    font-size: 13px;
+  }
+
+  .featured-story {
+    grid-template-rows: 460px;
+  }
+
+  .featured-overlay {
+    padding: 64px 28px 28px 28px;
+  }
+
+  .featured-headline {
+    font-size: 30px;
+  }
+
+  .featured-excerpt {
+    font-size: 15px;
+  }
+}
+
+/* Desktop Editorial Grid Breakpoint: 2fr Featured + 1fr Sidebar */
+@media screen and (min-width: 901px) {
+  .magazine-layout {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "header header"
+      "featured sidebar"
+      "articles articles"
+      "footer footer";
+  }
+
+  .magazine-title {
+    font-size: 52px;
+  }
+
+  .featured-story {
+    grid-template-rows: 1fr;
+    min-height: 520px;
+  }
+
+  .featured-headline {
+    font-size: 34px;
+  }
