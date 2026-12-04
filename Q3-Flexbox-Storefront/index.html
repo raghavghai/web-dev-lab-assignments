@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PageCraft Books - Responsive Bookstore</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#catalog" class="brand-logo">PageCraft<span>Books</span></a>
+        <ul class="nav-links">
+          <li><a href="#catalog">Bestsellers</a></li>
+          <li><a href="#catalog">Computer Science</a></li>
+          <li><a href="#catalog">Productivity</a></li>
+          <li><a href="#catalog">Design</a></li>
+          <li><a href="#catalog" class="cart-pill">Cart (0)</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="hero-banner">
+      <div class="container hero-content">
+        <span class="hero-tag">CURATED READERS EDITION &bull; 2026</span>
+        <h1 class="hero-heading">Essential Books for Curious Minds</h1>
+        <p class="hero-description">
+          Handpicked titles in software engineering, design thinking, personal
+          mastery, and human history — built with a responsive CSS Flexbox
+          layout.
+        </p>
+      </div>
+    </section>
+
+    <main class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Book Collection</h2>
+          <p class="section-subtitle">
+            Showing 9 top-rated hardcover and paperback editions
+          </p>
+        </div>
+
+        <div class="products-container">
+          <!-- Book 1 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-tech">Software Engineering</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg"
+                alt="Clean Code Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">Robert C. Martin</p>
+              <h3 class="book-title">Clean Code</h3>
+              <p class="book-summary">
+                A practical handbook of agile software craftsmanship and
+                readable code principles.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$34.99</span>
+                <span class="book-rating">&#9733; 4.8</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 2 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-growth">Productivity</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+                alt="Atomic Habits Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">James Clear</p>
+              <h3 class="book-title">Atomic Habits</h3>
+              <p class="book-summary">
+                An easy and proven framework for building strong habits and
+                breaking unproductive loops.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$16.99</span>
+                <span class="book-rating">&#9733; 4.9</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 3 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-tech">Software Engineering</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg"
+                alt="The Pragmatic Programmer Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">David Thomas &amp; Andrew Hunt</p>
+              <h3 class="book-title">The Pragmatic Programmer</h3>
+              <p class="book-summary">
+                Timeless engineering practices and career advice for building
+                adaptable, reliable software.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$39.50</span>
+                <span class="book-rating">&#9733; 4.9</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 4 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-growth">Focus &amp; Study</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg"
+                alt="Deep Work Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">Cal Newport</p>
+              <h3 class="book-title">Deep Work</h3>
+              <p class="book-summary">
+                Actionable rules for distraction-free concentration and
+                mastering cognitively demanding skills.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$18.49</span>
+                <span class="book-rating">&#9733; 4.7</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 5 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-design">UX &amp; Design</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780465050659-L.jpg"
+                alt="The Design of Everyday Things Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">Don Norman</p>
+              <h3 class="book-title">The Design of Everyday Things</h3>
+              <p class="book-summary">
+                Foundational guide to human-centered design, intuitive
+                interfaces, and visual usability.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$21.99</span>
+                <span class="book-rating">&#9733; 4.8</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 6 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-science">Psychology</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg"
+                alt="Thinking Fast and Slow Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">Daniel Kahneman</p>
+              <h3 class="book-title">Thinking, Fast and Slow</h3>
+              <p class="book-summary">
+                A Nobel laureate's deep exploration of intuition, analytical
+                reasoning, and cognitive bias.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$17.99</span>
+                <span class="book-rating">&#9733; 4.7</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 7 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-science">History</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg"
+                alt="Sapiens Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">Yuval Noah Harari</p>
+              <h3 class="book-title">Sapiens</h3>
+              <p class="book-summary">
+                A sweeping history tracing how humanity evolved through
+                cognitive, agricultural, and scientific eras.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$19.99</span>
+                <span class="book-rating">&#9733; 4.8</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 8 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-business">Startups</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780804139298-L.jpg"
+                alt="Zero to One Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">Peter Thiel &amp; Blake Masters</p>
+              <h3 class="book-title">Zero to One</h3>
+              <p class="book-summary">
+                Notes on startups, original technology innovation, and building
+                companies that shape the future.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$22.50</span>
+                <span class="book-rating">&#9733; 4.6</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book 9 -->
+          <div class="product-card">
+            <div class="cover-stage">
+              <span class="category-badge badge-business">Finance</span>
+              <img
+                src="https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg"
+                alt="The Psychology of Money Book Cover"
+                class="book-cover"
+              />
+            </div>
+            <div class="card-body">
+              <p class="book-author">Morgan Housel</p>
+              <h3 class="book-title">The Psychology of Money</h3>
+              <p class="book-summary">
+                Timeless stories exploring wealth, long-term compounding, and
+                thoughtful financial decisions.
+              </p>
+              <div class="price-row">
+                <span class="book-price">$15.99</span>
+                <span class="book-rating">&#9733; 4.9</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-cart">Add to Cart</button>
+                <button class="btn-buy">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p class="footer-brand">PageCraft Books</p>
+        <p class="footer-text">
+          Curated Academic &amp; Technical Bookstore &bull; Prices in USD ($)
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
