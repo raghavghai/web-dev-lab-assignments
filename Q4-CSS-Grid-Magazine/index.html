@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE CIRCUIT — Digital Tech &amp; AI Magazine</title>
+  </head>
+  <body>
+    <div class="magazine-layout">
+      <!-- Region 1: Masthead Header -->
+      <header class="masthead">
+        <div class="masthead-top">
+          <span class="issue-meta">ISSUE 42 &bull; DECEMBER 2026</span>
+          <span class="issue-meta">DIGITAL TECH &amp; AI EDITION</span>
+        </div>
+        <h1 class="magazine-title">THE CIRCUIT</h1>
+        <nav class="masthead-nav" aria-label="Magazine sections">
+          <a href="#featured">Lead Story</a>
+          <a href="#editors-picks">Editor&rsquo;s Picks</a>
+          <a href="#articles">Dispatches</a>
+          <a href="#newsletter">Briefing</a>
+          <a href="#footer">About</a>
+        </nav>
+      </header>
+
+      <!-- Region 2: Featured Hero Lead Story (Overlapping Grid Layout) -->
+      <section class="featured-story" id="featured">
+        <img
+          src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=960&h=600&q=80"
+          alt="Humanoid robotics research in laboratory"
+          class="featured-image"
+        />
+        <div class="featured-overlay">
+          <span class="kicker-badge">COVER STORY &bull; ROBOTICS</span>
+          <h2 class="featured-headline">
+            Inside the New Generation of Autonomous Embodied AI Systems
+          </h2>
+          <p class="featured-excerpt">
+            How multimodal foundation models and tactile sensors are moving
+            machine intelligence out of server racks and into precision
+            real-world engineering.
+          </p>
+          <p class="byline">By Ananya Sharma &bull; 8 min read</p>
+        </div>
+      </section>
+
+      <!-- Region 3: Editorial Sidebar Highlights -->
+      <aside class="editor-sidebar" id="editors-picks">
+        <div>
+          <h2 class="sidebar-heading">Editor&rsquo;s Picks</h2>
+          <div class="brief-list">
+            <div class="brief-item">
+              <span class="brief-index">01</span>
+              <div>
+                <span class="brief-tag">WEB PLATFORM</span>
+                <h3 class="brief-title">
+                  Why Native CSS Grid Subgrid Is Replacing Complex Layout Hacks
+                </h3>
+              </div>
+            </div>
+
+            <div class="brief-item">
+              <span class="brief-index">02</span>
+              <div>
+                <span class="brief-tag">SILICON</span>
+                <h3 class="brief-title">
+                  Next-Gen Edge NPUs Cut Local Inference Power Consumption by
+                  40%
+                </h3>
+              </div>
+            </div>
+
+            <div class="brief-item">
+              <span class="brief-index">03</span>
+              <div>
+                <span class="brief-tag">SECURITY</span>
+                <h3 class="brief-title">
+                  Post-Quantum Cryptography Standards Roll Out Across Major
+                  Browsers
+                </h3>
+              </div>
+            </div>
+
+            <div class="brief-item">
+              <span class="brief-index">04</span>
+              <div>
+                <span class="brief-tag">DEVELOPERS</span>
+                <h3 class="brief-title">
+                  Engineering Teams Shift Toward Automated Code Verification
+                  Pipelines
+                </h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="newsletter-box" id="newsletter">
+          <p class="newsletter-kicker">WEEKLY DISPATCH</p>
+          <h3 class="newsletter-title">The Sunday Tech Briefing</h3>
+          <p class="newsletter-copy">
+            Deep engineering essays and verified research summaries delivered
+            every week.
+          </p>
+          <button type="button" class="subscribe-button">Subscribe Free</button>
+        </div>
+      </aside>
+
+      <!-- Region 4: Multi-Column Fluid Articles Grid -->
+      <main class="articles-section" id="articles">
+        <div class="section-bar">
+          <h2 class="section-heading">Latest Dispatches</h2>
+          <span class="section-meta">6 EDITORIAL REPORTS</span>
+        </div>
+
+        <div class="articles-grid">
+          <!-- Article 1 -->
+          <article class="article-card">
+            <img
+              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=720&h=450&q=80"
+              alt="High density data center server racks"
+              class="article-image"
+            />
+            <div class="article-body">
+              <span class="article-category">INFRASTRUCTURE</span>
+              <h3 class="article-title">
+                Liquid-Cooled Data Centers Reshape Hyperscale Cloud Architecture
+              </h3>
+              <p class="article-summary">
+                Direct-to-chip thermal loops allow modern GPU clusters to double
+                rack density while lowering water usage.
+              </p>
+              <p class="article-meta">Rohan Mehta &bull; 5 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="article-card">
+            <img
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=720&h=450&q=80"
+              alt="Source code displayed on developer monitor"
+              class="article-image"
+            />
+            <div class="article-body">
+              <span class="article-category">WEB ENGINEERING</span>
+              <h3 class="article-title">
+                Designing Zero-Overflow Interfaces with Modern CSS Grid Units
+              </h3>
+              <p class="article-summary">
+                A deep look at pairing fractional tracks, minmax(), and
+                container-aware sizing for rock-solid responsive pages.
+              </p>
+              <p class="article-meta">Meera Nair &bull; 6 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="article-card">
+            <img
+              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=720&h=450&q=80"
+              alt="Utility scale solar panel array"
+              class="article-image"
+            />
+            <div class="article-body">
+              <span class="article-category">CLIMATE TECH</span>
+              <h3 class="article-title">
+                AI-Guided Microgrids Balance Solar Storage Across Campus
+                Networks
+              </h3>
+              <p class="article-summary">
+                Predictive load-forecasting models match renewable output to
+                peak compute demand in real time.
+              </p>
+              <p class="article-meta">Kabir Verma &bull; 4 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="article-card">
+            <img
+              src="https://images.unsplash.com/photo-1589254065909-b7086229d08c?auto=format&fit=crop&w=720&h=450&q=80"
+              alt="Compact robotics assistant hardware"
+              class="article-image"
+            />
+            <div class="article-body">
+              <span class="article-category">CONSUMER HARDWARE</span>
+              <h3 class="article-title">
+                Ambient Computing Devices Move Beyond Screens to Voice &amp;
+                Context
+              </h3>
+              <p class="article-summary">
+                Compact edge processors bring low-latency conversational
+                interfaces to everyday study and lab environments.
+              </p>
+              <p class="article-meta">Diya Kapoor &bull; 5 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="article-card">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=720&h=450&q=80"
+              alt="Clean modern laptop developer workspace"
+              class="article-image"
+            />
+            <div class="article-body">
+              <span class="article-category">DEVELOPER TOOLS</span>
+              <h3 class="article-title">
+                Local-First Dev Environments Speed Up Student Prototyping
+              </h3>
+              <p class="article-summary">
+                Lightweight browser playgrounds and instant live-reload editors
+                streamline frontend testing and debugging.
+              </p>
+              <p class="article-meta">Arjun Patel &bull; 4 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="article-card">
+            <img
+              src="https://images.unsplash.com/photo-1556761175-129418cb2dfe?auto=format&fit=crop&w=720&h=450&q=80"
+              alt="Engineering team collaborating in studio"
+              class="article-image"
+            />
+            <div class="article-body">
+              <span class="article-category">TECH CULTURE</span>
+              <h3 class="article-title">
+                Inside University AI Labs Building Open-Source Evaluation Tools
+              </h3>
+              <p class="article-summary">
+                Student researchers collaborate on reproducible benchmarks to
+                measure model reliability and efficiency.
+              </p>
+              <p class="article-meta">Neha Kulkarni &bull; 7 min read</p>
+            </div>
+          </article>
+        </div>
+      </main>
+
+      <!-- Region 5: Editorial Footer -->
+      <footer class="magazine-footer" id="footer">
+        <p class="footer-brand">THE CIRCUIT</p>
+        <p class="footer-note">
+          Independent Digital Tech &amp; AI Journal &bull; Built with CSS Grid
+          Template Areas, fr Units, and minmax()
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
